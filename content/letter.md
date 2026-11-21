@@ -58,7 +58,7 @@ en:
 
 
     ### LEGALIZATION NOW!
-  signtitle: First Signatories
+  signtitle: Signatories
 de:
   title: OFFENER BRIEF
   content: >-
@@ -118,7 +118,7 @@ de:
 
 
     ### LEGALISIERUNG JETZT!
-  signtitle: Erstunterzeichnende
+  signtitle: Unterzeichnende
 es:
   title: CARTA ABIERTA
   content: >-
