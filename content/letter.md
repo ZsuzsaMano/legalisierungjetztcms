@@ -343,7 +343,7 @@ es:
 
 
     ¡LEGALIZACIÓN YA!
-  signtitle: Primeros firmantes
+  signtitle: Firmantes
 ar:
   title: Demands -  Open letter
   content: >-
@@ -757,5 +757,5 @@ ar:
 
 
     !ية النب وةسق تشال
-  signtitle: ar
+  signtitle: Signatures
 ---
